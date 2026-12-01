@@ -1,6 +1,6 @@
 {
  "site": "https://apps.stellargrove.com",
- "updated": "2026-11-24",
+ "updated": "2026-12-01",
  "apps": [
   {
    "slug": "modelling-playground",
@@ -14,7 +14,7 @@
    "status": "Prototype",
    "simulated": false,
    "order": 1,
-   "date": "2026-11-23"
+   "date": "2026-11-30"
   },
   {
    "slug": "front-office",
@@ -28,7 +28,7 @@
    "status": "Prototype",
    "simulated": false,
    "order": 2,
-   "date": "2026-11-23"
+   "date": "2026-11-30"
   },
   {
    "slug": "fed-lab",
@@ -42,7 +42,7 @@
    "status": "Prototype",
    "simulated": false,
    "order": 3,
-   "date": "2026-11-23"
+   "date": "2026-11-30"
   },
   {
    "slug": "command-center",
@@ -57,7 +57,7 @@
    "status": "Prototype",
    "simulated": true,
    "order": 3,
-   "date": "2026-11-23"
+   "date": "2026-11-30"
   },
   {
    "slug": "pass-through",
@@ -71,7 +71,7 @@
    "status": "Prototype",
    "simulated": false,
    "order": 4,
-   "date": "2026-11-23"
+   "date": "2026-11-30"
   },
   {
    "slug": "growing-season",
@@ -85,7 +85,7 @@
    "status": "Prototype",
    "simulated": true,
    "order": 5,
-   "date": "2026-11-23"
+   "date": "2026-11-30"
   }
  ]
 }
