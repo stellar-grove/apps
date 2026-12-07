@@ -1,6 +1,6 @@
 {
  "site": "https://apps.stellargrove.com",
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "apps": [
   {
    "slug": "modelling-playground",
@@ -60,6 +60,21 @@
    "date": "2026-11-30"
   },
   {
+   "slug": "storage-ops",
+   "url": "/storage-ops/",
+   "title": "Storage Ops",
+   "summary": "Run a fictional three-facility self-storage operator: live site maps of every unit, gate traffic, street-rate pricing on an Erlang loss model, existing-tenant rate increases, collections and NOI.",
+   "tags": [
+    "Operations",
+    "Revenue management",
+    "Simulation"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 4,
+   "date": "2026-12-01"
+  },
+  {
    "slug": "pass-through",
    "url": "/pass-through/",
    "title": "Who Pays?",
@@ -74,6 +89,21 @@
    "date": "2026-11-30"
   },
   {
+   "slug": "bench-lab",
+   "url": "/bench-lab/",
+   "title": "Bench Lab",
+   "summary": "A lab information system for a fictional assay core: drill from freezer to tube, design a 96-well plate, watch a simulated reader and qPCR cycler run, and see 4PL dose-response fits, plate QC, growth rates and a plasmid map.",
+   "tags": [
+    "Life sciences",
+    "Lab operations",
+    "Curve fitting"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 5,
+   "date": "2026-12-01"
+  },
+  {
    "slug": "growing-season",
    "url": "/growing-season/",
    "title": "Growing Season Planner",
@@ -86,6 +116,124 @@
    "simulated": true,
    "order": 5,
    "date": "2026-11-30"
+  },
+  {
+   "slug": "pick-path",
+   "url": "/pick-path/",
+   "title": "Pick Path",
+   "summary": "Run a fictional fulfillment center's pick floor: six pickers walking live routes, four routing policies, slotting and batching, a picker's handheld scanner and a supervisor board.",
+   "tags": [
+    "Logistics",
+    "Operations research",
+    "Simulation"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 6,
+   "date": "2026-11-30"
+  },
+  {
+   "slug": "kitchen-line",
+   "url": "/kitchen-line/",
+   "title": "Kitchen Line",
+   "summary": "Run a fictional restaurant's Saturday dinner on a kitchen display: a live ticket rail with ageing timers, stations as queues you can restaff live, rush mode, a service report and an Erlang C staffing planner.",
+   "tags": [
+    "Hospitality",
+    "Queueing",
+    "Simulation"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 7,
+   "date": "2026-12-01"
+  },
+  {
+   "slug": "dispatch-board",
+   "url": "/dispatch-board/",
+   "title": "Dispatch Board",
+   "summary": "Dispatch a fictional home-services company's technicians across a simulated town: trucks on a live map, batch-optimal (Hungarian), greedy or manual dispatch with ranked suggestions, a technician app and a day report.",
+   "tags": [
+    "Field service",
+    "Operations research",
+    "Simulation"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 8,
+   "date": "2026-12-01"
+  },
+  {
+   "slug": "touchline",
+   "url": "/touchline/",
+   "title": "Touchline",
+   "summary": "A youth soccer coach's game-day app for a fictional 7v7 team: drag-and-drop formation board, game clock with substitution alerts, fair playing time, a rotation planner and the season.",
+   "tags": [
+    "Sports",
+    "Coaching"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 9,
+   "date": "2026-11-30"
+  },
+  {
+   "slug": "ledger",
+   "url": "/ledger/",
+   "title": "Ledger",
+   "summary": "A personal finance prototype for a fictional household: net worth with live simulated prices on fictional tickers, holdings that flash as they move, budget rings and a Monte Carlo retirement projection.",
+   "tags": [
+    "Personal finance",
+    "Simulation"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 10,
+   "date": "2026-11-30"
+  },
+  {
+   "slug": "rent-roll",
+   "url": "/rent-roll/",
+   "title": "Rent Roll",
+   "summary": "A property-management prototype for a fictional landlord: rent collection through the month, a building heat grid, a drag-and-drop maintenance board, tenant chat and the tenant's own portal.",
+   "tags": [
+    "Real estate",
+    "Operations"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 11,
+   "date": "2026-11-30"
+  },
+  {
+   "slug": "cannabis-ops",
+   "url": "/cannabis-ops/",
+   "title": "Cannabis Ops",
+   "summary": "A fictional Maryland cannabis business with dispensary, cultivator and processor licences in any combination, on real, cited rules, plus a full P&L with operating expenses and income tax with and without Section 280E, a combined P&L with intercompany eliminations, a transfer-price lever and the house-brand value chain. Processor: live production floor, runs and yields with genealogy, products and dosing against the 10 mg / 100 mg rule, sales. Cultivator: live grow floor, perpetual-harvest schedule, yields and lab results, wholesale with the 50 lb rule, canopy. Dispensary, with 13 months of simulated history: a register that pulls up each member's purchase history and enforces the daily personal use amount, customer and brand history, a revenue and cost-of-goods forecast with a backtest, cannabis and non-cannabis inventory with three tax rates, and seed-to-sale counts with the 0.5% discrepancy rule.",
+   "tags": [
+    "Regulated retail",
+    "Compliance",
+    "Simulation"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 12,
+   "date": "2026-11-30"
+  },
+  {
+   "slug": "selvedge",
+   "url": "/selvedge/",
+   "title": "Selvedge",
+   "summary": "Run a fictional American-made apparel maker from sewing line to customer: a denim plant's season against fixed capacity, honest ship dates at checkout, the whole line across three plants and seven sales channels, and an ROI model for the data-science case studies.",
+   "tags": [
+    "Manufacturing",
+    "Retail",
+    "Operations research",
+    "Simulation"
+   ],
+   "status": "Prototype",
+   "simulated": true,
+   "order": 14,
+   "date": "2026-12-02"
   }
  ]
 }

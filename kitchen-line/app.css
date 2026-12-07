@@ -1,0 +1,30 @@
+/* Kitchen Line — app styles on top of kit.css */
+.rail { display: flex; gap: 12px; overflow-x: auto; padding: 6px 2px 14px; min-height: 280px; align-items: flex-start; scroll-behavior: smooth; }
+.tk { flex: none; width: 214px; background: var(--card); border: 1px solid var(--border); border-top: 6px solid var(--age); border-radius: 10px; box-shadow: var(--shadow); padding: 10px 12px; transition: border-color 1s linear, opacity .3s; }
+.tk.enter { animation: tkIn .45s cubic-bezier(.2,.7,.2,1); }
+@keyframes tkIn { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: none; } }
+.tk.flick { animation: flick .42s cubic-bezier(.5,0,.75,0) forwards; }
+@keyframes flick { to { opacity: 0; transform: translateY(-80px) rotate(-6deg); } }
+.tk.ready { box-shadow: 0 0 0 2px var(--ok); }
+.tk.plating { opacity: .75; }
+.tk-h { display: flex; align-items: baseline; gap: 8px; font-size: 12px; border-bottom: 1px dashed var(--border); padding-bottom: 6px; margin-bottom: 6px; }
+.tk-h b { font: 400 18px var(--head); }
+.tk-h span { color: var(--muted-fg); }
+.tk-t { margin-left: auto; font-weight: 700; color: var(--age) !important; font-family: var(--mono); }
+.tk-items { display: flex; flex-direction: column; gap: 4px; }
+.tk-i { display: grid; grid-template-columns: 26px 1fr 22px; gap: 6px; align-items: center; font-size: 12.5px; }
+.tk-i.done .tk-d { text-decoration: line-through; color: var(--muted-fg); }
+.tk-st { font: 700 9px var(--font); color: #fff; border-radius: 4px; text-align: center; padding: 2px 0; }
+.tk-s { text-align: center; color: var(--ok); font-weight: 700; }
+.tk-p { display: inline-block; width: 16px; height: 16px; border-radius: 50%; background: conic-gradient(var(--warn) calc(var(--p) * 360deg), var(--muted) 0); vertical-align: middle; }
+.tk-bump { width: 100%; justify-content: center; margin-top: 8px; }
+.tk-plate { text-align: center; margin-top: 8px; color: var(--muted-fg); }
+.ld-row { display: grid; grid-template-columns: 70px 110px 1fr 80px; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+.ld-slots { display: flex; gap: 3px; flex-wrap: wrap; }
+.ld-slots i { width: 16px; height: 16px; border-radius: 4px; background: var(--muted); transition: background .3s; }
+.ld-slots i.on { background: var(--c); }
+.ld-q { text-align: right; font-weight: 600; font-size: 12px; }
+.gauge { --u: 0; width: 140px; height: 70px; margin: 10px auto 0; border-radius: 140px 140px 0 0; background: conic-gradient(from 270deg at 50% 100%, var(--c) calc(var(--u) * 180deg), var(--muted) 0 180deg, transparent 0); position: relative; transition: --u .6s; }
+.gauge::after { content: ""; position: absolute; left: 22px; right: 22px; bottom: 0; height: 48px; border-radius: 96px 96px 0 0; background: var(--card); }
+.gauge span { position: absolute; left: 0; right: 0; bottom: 2px; text-align: center; z-index: 1; font: 400 22px var(--head); }
+@property --u { syntax: "<number>"; inherits: true; initial-value: 0; }

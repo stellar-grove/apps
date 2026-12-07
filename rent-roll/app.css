@@ -1,0 +1,32 @@
+/* Rent Roll — app styles on top of kit.css */
+.big-num { font: 400 34px var(--head); }
+.collect { height: 14px; border-radius: 7px; background: var(--muted); overflow: hidden; margin-top: 12px; }
+.collect-fill { height: 100%; background: linear-gradient(90deg, var(--brand), #43c27a); border-radius: 7px; transition: width .8s cubic-bezier(.2,.7,.2,1); }
+.bld { display: flex; flex-direction: column; gap: 4px; }
+.fl { display: flex; gap: 4px; align-items: center; }
+.fl > span { width: 16px; font-size: 10px; color: var(--muted-fg); }
+.cell { flex: 1; height: 26px; border-radius: 5px; border: 0; cursor: pointer; transition: background .5s ease, transform .12s; }
+.cell:hover { transform: scale(1.08); }
+.kanban { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; align-items: start; }
+.kcol { background: var(--muted); border-radius: 12px; padding: 10px; min-height: 380px; display: flex; flex-direction: column; gap: 8px; transition: background .2s, box-shadow .2s; }
+.kcol.over { box-shadow: inset 0 0 0 2px var(--brand); background: var(--opp-bg); }
+.kh { display: flex; justify-content: space-between; align-items: center; padding: 2px 4px 6px; }
+.kc { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; cursor: grab; box-shadow: var(--shadow); }
+.kc.urgent { border-left: 4px solid var(--crit); }
+.kc.dragging { opacity: .4; transform: rotate(2deg); }
+.chat-p { display: flex; flex-direction: column; padding: 8px 10px; border-radius: 8px; color: inherit; }
+.chat-p:hover, .chat-p.on { background: var(--muted); text-decoration: none; }
+.msgs { height: 380px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; padding: 6px; background: var(--soft); border-radius: 10px; }
+.msg { max-width: 72%; padding: 8px 12px; border-radius: 14px 14px 14px 4px; background: var(--card); border: 1px solid var(--border); font-size: 13px; animation: fade .25s; }
+.msg.me { align-self: flex-end; background: var(--brand); color: #fff; border-color: transparent; border-radius: 14px 14px 4px 14px; }
+.msg.typing { display: flex; gap: 4px; width: 56px; }
+.msg.typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted-fg); animation: bounce 1s infinite; }
+.msg.typing i:nth-child(2) { animation-delay: .15s; } .msg.typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes bounce { 0%, 60%, 100% { transform: none; } 30% { transform: translateY(-5px); } }
+.tp-card { background: #062f4f; color: #fff; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 4px; margin: 10px 0; }
+.tp-card b { font: 700 28px var(--mono); color: var(--gold); }
+.tp-card .small { color: #9fb6c6; }
+.tp-btn { width: 100%; justify-content: center; padding: 11px; border-radius: 12px; margin-top: 8px; }
+.tp-row { width: 100%; display: flex; gap: 10px; align-items: center; text-align: left; padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); margin: 6px 0; cursor: pointer; }
+.tp-h { font: 400 20px var(--head); margin: 8px 0; }
+@media (max-width: 1100px) { .kanban { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

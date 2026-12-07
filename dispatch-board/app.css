@@ -1,0 +1,44 @@
+/* Dispatch Board — app styles on top of kit.css */
+.town { width: 100%; display: block; border-radius: 10px; }
+.land { fill: #eef1ea; }
+:root[data-theme="dark"] .land { fill: #0d2433; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .land { fill: #0d2433; } }
+.river { fill: none; stroke: #9cc7e4; stroke-width: 26; opacity: .55; }
+.park { fill: #b9dcc0; opacity: .6; }
+.st { stroke: var(--card); stroke-width: 3; opacity: .9; }
+.art { stroke: #f0d48a; stroke-width: 6; opacity: .75; }
+.hood { font: 600 11px var(--font); fill: var(--muted-fg); letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+.drv { fill: none; stroke-width: 3; opacity: .9; }
+.plan { fill: none; stroke-width: 2; stroke-dasharray: 6 5; opacity: .6; }
+.job circle:first-child { stroke: #fff; stroke-width: 2; }
+.job.done { opacity: .35; }
+.job.emergency circle:first-child { stroke: var(--crit); stroke-width: 3; }
+.job-ring { fill: none; stroke: var(--crit); stroke-width: 2; animation: ring2 1.3s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes ring2 { from { opacity: .9; transform: scale(.6); } to { opacity: 0; transform: scale(1.5); } }
+.tick { fill: none; stroke: #fff; stroke-width: 2; }
+.truck rect { stroke: #062f4f; stroke-width: 1.5; }
+.truck-l { font: 700 10px var(--font); fill: #062f4f; text-anchor: middle; }
+.onsite { fill: none; stroke: var(--ok); stroke-width: 2; stroke-dasharray: 3 3; animation: spin 6s linear infinite; transform-box: fill-box; transform-origin: center; }
+.jl { max-height: 560px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; }
+.jl-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; transition: background .15s; animation: fade .3s; }
+.jl-row:hover { background: var(--muted); }
+.jl-row.emergency { border-left: 4px solid var(--crit); }
+.em { font: 700 9px var(--font); letter-spacing: .06em; color: #fff; background: var(--crit); border-radius: 4px; padding: 1px 5px; margin-left: 4px; }
+.roster { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.rs { display: grid; grid-template-columns: 30px 1fr; gap: 4px 10px; padding: 10px; border: 1px solid var(--border); border-radius: 10px; }
+.rs > div:nth-child(3), .rs > div:nth-child(4) { grid-column: 1 / -1; }
+.rs-dot { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; font-weight: 700; color: #062f4f; }
+.sug { display: grid; grid-template-columns: 30px 1fr auto auto; gap: 10px; align-items: center; padding: 8px; border: 1px solid var(--border); border-radius: 8px; margin-top: 6px; }
+.sug.best { border-color: var(--brand); background: var(--opp-bg); }
+.tv-big { font: 400 20px var(--head); text-align: center; margin-top: 40px; }
+.tv-card { border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin: 8px 0; background: var(--card); }
+.tv-card.emergency { border-left: 4px solid var(--crit); }
+.tv-issue { font: 400 19px var(--head); margin: 4px 0; }
+.tv-eta { background: #062f4f; color: #fff; border-radius: 12px; padding: 14px; text-align: center; margin: 8px 0; display: flex; flex-direction: column; }
+.tv-eta span { color: #9fb6c6; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+.tv-eta b { font: 700 34px var(--mono); color: var(--gold); }
+.tv-check { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; font-size: 13px; }
+.tv-photo { margin: 6px 0; }
+.tv-next { border-top: 1px solid var(--border); padding: 6px 0; font-size: 13px; }
+.rf-btn { width: 100%; justify-content: center; padding: 11px; border-radius: 12px; font-weight: 600; }
+@media (max-width: 1100px) { .roster { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
