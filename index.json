@@ -6,7 +6,7 @@
    "slug": "modelling-playground",
    "url": "/modelling-playground/",
    "title": "Modelling Playground",
-   "summary": "Change the models themselves: drive a population into chaos, click a phase plane to release predators and prey, and simulate colonies going extinct.",
+   "summary": "Change the models themselves: push a population model into chaos, click a phase plane to release predators and prey, and watch simulated colonies drift toward extinction.",
    "tags": [
     "Mathematical modelling",
     "Interactive"
@@ -48,7 +48,7 @@
    "slug": "command-center",
    "url": "/command-center/",
    "title": "Hospital Command Center",
-   "summary": "Run a fictional 500-bed health system hour by hour: census by unit and site, Monte Carlo forecasts, weather and surge scenarios, early-warning monitoring of simulated patients, and unit-level finance.",
+   "summary": "Run a fictional 500-bed health system hour by hour: census by unit and site, Monte Carlo forecasts, surge scenarios, early-warning monitoring of simulated patients and unit finance.",
    "tags": [
     "Healthcare operations",
     "Simulation",
@@ -92,7 +92,7 @@
    "slug": "bench-lab",
    "url": "/bench-lab/",
    "title": "Bench Lab",
-   "summary": "A lab information system for a fictional assay core: drill from freezer to tube, design a 96-well plate, watch a simulated reader and qPCR cycler run, and see 4PL dose-response fits, plate QC, growth rates and a plasmid map.",
+   "summary": "A lab information system for a fictional assay core: drill from freezer to tube, design a 96-well plate, run a simulated reader and qPCR cycler, and see dose-response fits and plate QC.",
    "tags": [
     "Life sciences",
     "Lab operations",
@@ -136,7 +136,7 @@
    "slug": "kitchen-line",
    "url": "/kitchen-line/",
    "title": "Kitchen Line",
-   "summary": "Run a fictional restaurant's Saturday dinner on a kitchen display: a live ticket rail with ageing timers, stations as queues you can restaff live, rush mode, a service report and an Erlang C staffing planner.",
+   "summary": "Run a fictional restaurant's Saturday dinner on a kitchen display: a live ticket rail with ageing timers, stations you can restaff live, rush mode and an Erlang C staffing planner.",
    "tags": [
     "Hospitality",
     "Queueing",
@@ -151,7 +151,7 @@
    "slug": "dispatch-board",
    "url": "/dispatch-board/",
    "title": "Dispatch Board",
-   "summary": "Dispatch a fictional home-services company's technicians across a simulated town: trucks on a live map, batch-optimal (Hungarian), greedy or manual dispatch with ranked suggestions, a technician app and a day report.",
+   "summary": "Dispatch a fictional home-services company's technicians across a simulated town: trucks on a live map, optimal, greedy or manual dispatch, a technician app and a day report.",
    "tags": [
     "Field service",
     "Operations research",
@@ -180,7 +180,7 @@
    "slug": "ledger",
    "url": "/ledger/",
    "title": "Ledger",
-   "summary": "A personal finance prototype for a fictional household: net worth with live simulated prices on fictional tickers, holdings that flash as they move, budget rings and a Monte Carlo retirement projection.",
+   "summary": "A personal finance prototype for a fictional household: net worth with live simulated prices on fictional tickers, budget rings and a Monte Carlo retirement projection.",
    "tags": [
     "Personal finance",
     "Simulation"
@@ -208,7 +208,7 @@
    "slug": "cannabis-ops",
    "url": "/cannabis-ops/",
    "title": "Cannabis Ops",
-   "summary": "A fictional Maryland cannabis business with dispensary, cultivator and processor licences in any combination, on real, cited rules, plus a full P&L with operating expenses and income tax with and without Section 280E, a combined P&L with intercompany eliminations, a transfer-price lever and the house-brand value chain. Processor: live production floor, runs and yields with genealogy, products and dosing against the 10 mg / 100 mg rule, sales. Cultivator: live grow floor, perpetual-harvest schedule, yields and lab results, wholesale with the 50 lb rule, canopy. Dispensary, with 13 months of simulated history: a register that pulls up each member's purchase history and enforces the daily personal use amount, customer and brand history, a revenue and cost-of-goods forecast with a backtest, cannabis and non-cannabis inventory with three tax rates, and seed-to-sale counts with the 0.5% discrepancy rule.",
+   "summary": "A fictional Maryland cannabis business on real, cited rules: a dispensary register and inventory, a cultivator's grow floor, a processor's production runs, and a P&L with and without Section 280E.",
    "tags": [
     "Regulated retail",
     "Compliance",
@@ -223,7 +223,7 @@
    "slug": "selvedge",
    "url": "/selvedge/",
    "title": "Selvedge",
-   "summary": "Run a fictional American-made apparel maker from sewing line to customer: a denim plant's season against fixed capacity, honest ship dates at checkout, the whole line across three plants and seven sales channels, and an ROI model for the data-science case studies.",
+   "summary": "Run a fictional American-made apparel maker from sewing line to customer: a denim plant against fixed capacity, honest ship dates at checkout, three plants, seven sales channels and an ROI model.",
    "tags": [
     "Manufacturing",
     "Retail",
